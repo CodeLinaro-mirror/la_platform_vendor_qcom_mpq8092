@@ -4,8 +4,13 @@ PRODUCT_NAME := mpq8092
 PRODUCT_DEVICE := mpq8092
 
 # Audio configuration file
+
+PRODUCT_COPY_FILES += device/qcom/msm8092/media/media_codecs_8092.xml:system/etc/media_codecs.xml
+
 PRODUCT_COPY_FILES += \
     device/qcom/mpq8092/audio_policy.conf:system/etc/audio_policy.conf \
+    device/qcom/mpq8092/mixer_paths.xml:system/etc/mixer_paths.xml \
+
 
 # audio UCM files
 PRODUCT_COPY_FILES += device/qcom/mpq8092/snd_soc_msm/snd_soc_msm_Taiko:system/etc/snd_soc_msm/snd_soc_msm_Taiko \
