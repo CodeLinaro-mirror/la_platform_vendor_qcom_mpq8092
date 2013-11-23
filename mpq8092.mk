@@ -3,6 +3,8 @@ $(call inherit-product, device/qcom/common/common.mk)
 PRODUCT_NAME := mpq8092
 PRODUCT_DEVICE := mpq8092
 
+PRODUCT_BOOT_JARS += qcmediaplayer:WfdCommon:oem-services:qcom.fmradio:org.codeaurora.Performance
+
 # Audio configuration file
 PRODUCT_COPY_FILES += \
     device/qcom/mpq8092/audio_policy.conf:system/etc/audio_policy.conf \
