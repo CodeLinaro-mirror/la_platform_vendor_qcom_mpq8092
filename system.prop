@@ -19,16 +19,11 @@ DEVICE_PROVISIONED=1
 # Start in cdma mode
 ro.telephony.default_network=5
 
-debug.sf.hw=0
-debug.egl.hw=0
-#debug.composition.type=c2d
 persist.hwc.mdpcomp.enable=true
-#debug.mdpcomp.logs=0
 dalvik.vm.heapsize=36m
 dev.pm.dyn_samplingrate=1
 persist.demo.hdmirotationlock=false
 
-#ro.hdmi.enable=true
 #tunnel.decode=true
 #tunnel.audiovideo.decode=true
 #lpa.decode=false
@@ -66,7 +61,7 @@ persist.timed.enable=true
 ro.opengles.version=131072
 
 # System property for cabl
-ro.qualcomm.cabl=1
+ro.qualcomm.cabl=0
 
 #
 # System props for telephony
