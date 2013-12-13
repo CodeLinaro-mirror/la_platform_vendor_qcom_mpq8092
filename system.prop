@@ -74,3 +74,10 @@ persist.fuse_sdcard=true
 
 #Set composition for USB
 persist.sys.usb.config=diag,adb
+
+#enable tunnel mode by default
+audio.offload.disable=0
+#enable offload audio video playback by default
+av.offload.enable=true
+audio.offload.min.duration.secs=10
+audio.offload.disable=0
