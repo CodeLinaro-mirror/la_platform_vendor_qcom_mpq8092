@@ -7,7 +7,8 @@ endif #TARGET_USES_QCOM_BSP
 
 # media_profiles and media_codecs xmls for 8092
 ifeq ($(TARGET_ENABLE_QC_AV_ENHANCEMENTS), true)
-PRODUCT_COPY_FILES += device/qcom/mpq8092/media/media_codecs_8092.xml:system/etc/media_codecs.xml
+PRODUCT_COPY_FILES += device/qcom/mpq8092/media/media_profiles_8092.xml:system/etc/media_profiles.xml \
+                      device/qcom/mpq8092/media/media_codecs_8092.xml:system/etc/media_codecs.xml
 endif  #TARGET_ENABLE_QC_AV_ENHANCEMENTS
 
 TARGET_ENABLE_MULTIPLE_DSP_DECODE := true
