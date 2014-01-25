@@ -18,8 +18,8 @@ ril.subscription.types=NV,RUIM
 DEVICE_PROVISIONED=1
 # Start in cdma mode
 ro.telephony.default_network=5
-# disable mdp composition
-persist.hwc.mdpcomp.enable=false
+
+persist.hwc.mdpcomp.enable=true
 dalvik.vm.heapsize=36m
 dev.pm.dyn_samplingrate=1
 persist.demo.hdmirotationlock=false
