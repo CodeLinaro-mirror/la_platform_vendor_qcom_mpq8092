@@ -85,3 +85,6 @@ audio.offload.disable=0
 av.offload.enable=true
 audio.offload.min.duration.secs=10
 audio.offload.disable=0
+
+#Enable 10bit bwc on VPU output
+persist.vfm.10bit.enable=1
