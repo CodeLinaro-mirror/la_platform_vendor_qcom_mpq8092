@@ -23,6 +23,8 @@ persist.hwc.mdpcomp.enable=true
 dalvik.vm.heapsize=36m
 dev.pm.dyn_samplingrate=1
 persist.demo.hdmirotationlock=false
+#use navigation bar
+qemu.hw.mainkeys=0
 
 #tunnel.decode=true
 #tunnel.audiovideo.decode=true
