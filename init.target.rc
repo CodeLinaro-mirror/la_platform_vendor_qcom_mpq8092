@@ -31,7 +31,6 @@ on early-init
     mkdir /firmware 0771 system system
     symlink /data/tombstones /tombstones
 
-
 on fs
     mount_all fstab.qcom
 
@@ -61,6 +60,11 @@ on property:persist.usb.chgdisabled=1
 
 on property:persist.usb.chgdisabled=0
     write /sys/class/power_supply/battery/charging_enabled 1
+
+service mpq_standby_app /system/bin/mpq_standby_app
+    class late_start
+    user root
+    oneshot
 
 service qrngd /system/bin/qrngd -f
    class main
