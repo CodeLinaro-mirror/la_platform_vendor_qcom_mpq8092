@@ -23,6 +23,8 @@ persist.hwc.mdpcomp.enable=true
 dalvik.vm.heapsize=36m
 dev.pm.dyn_samplingrate=1
 persist.demo.hdmirotationlock=false
+#use navigation bar
+qemu.hw.mainkeys=0
 
 #tunnel.decode=true
 #tunnel.audiovideo.decode=true
@@ -85,3 +87,6 @@ audio.offload.disable=0
 av.offload.enable=true
 audio.offload.min.duration.secs=10
 audio.offload.disable=0
+
+#Enable 10bit bwc on VPU output
+persist.vfm.10bit.enable=1
